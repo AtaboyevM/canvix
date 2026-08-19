@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "john@mail.com",
+      "password": "changeme",
+      "name": "Jhon",
+      "role": "customer",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "creationAt": "2026-08-18T05:27:51.000Z",
+      "updatedAt": "2026-08-18T05:27:51.000Z"
+    },
+    {
+      "id": 2,
+      "email": "maria@mail.com",
+      "password": "12345",
+      "name": "Maria",
+      "role": "customer",
+      "avatar": "https://i.pravatar.cc/150?img=47",
+      "creationAt": "2026-08-18T05:27:51.000Z",
+      "updatedAt": "2026-08-18T05:27:51.000Z"
+    },
+    {
+      "id": 3,
+      "email": "admin@mail.com",
+      "password": "admin123",
+      "name": "Admin",
+      "role": "admin",
+      "avatar": "https://i.pravatar.cc/150?img=68",
+      "creationAt": "2026-08-18T05:27:51.000Z",
+      "updatedAt": "2026-08-18T05:27:51.000Z"
+    },
+    {
+      "id": 6,
+      "email": "abc@gamil.com",
+      "password": "43677gd",
+      "name": "suru",
+      "role": "customer",
+      "avatar": "https://i.pravatar.cc/150?img=32",
+      "creationAt": "2026-08-18T05:28:03.000Z",
+      "updatedAt": "2026-08-18T05:28:03.000Z"
+    },
+    {
+      "id": 7,
+      "email": "shin@gmail.com",
+      "password": "1234567",
+      "name": "durga",
+      "role": "customer",
+      "avatar": "https://i.pravatar.cc/150?img=44",
+      "creationAt": "2026-08-18T05:28:32.000Z",
+      "updatedAt": "2026-08-18T05:28:32.000Z"
+    },
+    {
+      "id": 8,
+      "email": "luffy@gmail.com",
+      "password": "luffy1234",
+      "name": "luffy",
+      "role": "customer",
+      "avatar": "https://i.pravatar.cc/150?img=11",
+      "creationAt": "2026-08-18T05:29:23.000Z",
+      "updatedAt": "2026-08-18T05:29:23.000Z"
+    },
+    {
+      "id": 9,
+      "email": "luffy@gmail.com",
+      "password": "123456",
+      "name": "luffy",
+      "role": "customer",
+      "avatar": "https://i.pravatar.cc/150?img=13",
+      "creationAt": "2026-08-18T05:29:30.000Z",
+      "updatedAt": "2026-08-18T05:29:30.000Z"
+    },
+    {
+      "id": 10,
+      "email": "luffy@gmail.com",
+      "password": "123456",
+      "name": "luffy",
+      "role": "customer",
+      "avatar": "https://i.pravatar.cc/150?img=14",
+      "creationAt": "2026-08-18T05:29:30.000Z",
+      "updatedAt": "2026-08-18T05:29:30.000Z"
+    }
+  ]
+}

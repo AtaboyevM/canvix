@@ -1,0 +1,140 @@
+.Contact-Wrapper {
+  width: 100%;
+  padding: 80px 160px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  background-color: #ffffff;
+}
+
+.left-inputs {
+    width: 87%;
+    background-color: #f4f4f5;
+  padding: 40px;
+  border-radius: 24px;
+  box-sizing: border-box;
+}
+
+.left-inputs form {
+  display: flex;
+  flex-direction: column;
+}
+
+.left-inputs label {
+  font-family: var(--font-dm);
+  font-size: 13px;
+  font-weight: 500;
+  color: #18181b;
+  margin-bottom: 4px;
+}
+
+.left-inputs input,
+.left-inputs textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #d4d4d8;
+  outline: none;
+  padding: 8px 0;
+  font-family: var(--font-dm);
+  font-size: 15px;
+  color: #18181b;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.left-inputs textarea {
+  height: 60px;
+}
+
+.contact-btn {
+  align-self: flex-start;
+  background-color: #18181b;
+  color: #ffffff;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 30px;
+  font-family: var(--font-dm);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.right-title {
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+}
+
+.LetsContact {
+  font-family: var(--font-roboto-serif);
+  font-size: 48px;
+  font-weight: 700;
+  color: #18181b;
+  margin: 0 0 16px 0;
+}
+
+.lets-desc {
+  font-family: var(--font-dm);
+  font-size: 15px;
+  line-height: 1.6;
+  color: #71717a;
+  margin: 0 0 36px 0;
+}
+
+.Line {
+  display: none;
+}
+
+.social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.social-icons div {
+  width: 44px;
+  height: 44px;
+  background-color: #18181b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 20px;
+  margin-right: 16px;
+}
+
+.social-icons h3 {
+  width: 100%;
+  font-family: var(--font-dm);
+  font-size: 15px;
+  font-weight: 700;
+  color: #18181b;
+}
+
+.social-icons span {
+  width: 100%;
+  font-family: var(--font-dm);
+  font-size: 13px;
+  color: #71717a;
+}
+
+.Contact-Maps{
+  width: 100%;
+  padding: 0 160px 80px 160px;
+  box-sizing: border-box;
+}
+
+.Contact-Maps img {
+  width: 100%;
+  height: 314px;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
